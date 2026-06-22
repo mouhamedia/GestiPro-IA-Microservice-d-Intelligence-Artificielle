@@ -1,0 +1,1 @@
+# GestiPro IA - Microservice FastAPI
