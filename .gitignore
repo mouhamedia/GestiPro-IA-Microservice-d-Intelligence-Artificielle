@@ -1,0 +1,7 @@
+.env
+.DS_Store
+fastapi/.venv/
+fastapi/__pycache__/
+fastapi/**/__pycache__/
+fastapi/.pytest_cache/
+fastapi/models/*.pkl
